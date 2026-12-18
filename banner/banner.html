@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>ফেমাস জেন্টস পার্লার — ব্যানার</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style id="page">@page { size: 10in 48in; margin: 0; }</style>
+<style>
+  :root { --bg:#0f0d0b; --card:#1d1914; --line:#3a3226; --gold:#d4a64a; --gold-2:#f0cf85; --text:#f3ece0; --muted:#b3a792; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 10in; background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Hind Siliguri", sans-serif; color: var(--text); line-height: 1.35; }
+  .sheet { min-height: 48in; padding: 0.6in 0.55in 0.5in; display: flex; flex-direction: column;
+    background: repeating-linear-gradient(135deg, transparent 0 0.3in, rgba(212,166,74,.04) 0.3in 0.33in), var(--bg); }
+  h1, h2, .price, .no { font-family: "Baloo Da 2", "Hind Siliguri", sans-serif; }
+
+  header { text-align: center; padding-bottom: 0.35in; border-bottom: 3px solid var(--gold); margin-bottom: 0.15in; }
+  h1 { font-size: 64pt; line-height: 1.15; margin: 0 0 0.18in; color: #ff0000; letter-spacing: .01em;
+    text-shadow:
+      1px 1px 0 #c3000f, 2px 2px 0 #b3000e, 3px 3px 0 #a3000d, 4px 4px 0 #93000c, 5px 5px 0 #83000b,
+      6px 6px 0 #74000a, 7px 7px 0 #650009, 8px 8px 0 #560008, 9px 9px 0 #470006,
+      12px 13px 8px rgba(0,0,0,.65), 16px 20px 26px rgba(0,0,0,.75), 0 0 32px rgba(230,0,18,.3); }
+  .owner { font-size: 20pt; font-weight: 600; color: var(--text); }
+  .owner span, .contact span { color: var(--gold); }
+  .contact { font-size: 16pt; color: var(--text); margin-top: 0.06in; }
+  .tagline { display: inline-block; margin-top: 0.22in; padding: 0.04in 0.35in; border-radius: 999px;
+    background: var(--gold); color: #1a1408; font-family: "Baloo Da 2", sans-serif; font-weight: 800; font-size: 20pt; }
+
+  section { padding-top: 0.28in; }
+  .sec-head { display: flex; align-items: center; gap: 0.18in; margin-bottom: 0.15in; padding-bottom: 0.1in; border-bottom: 1px solid var(--line); }
+  .icon { flex: 0 0 0.7in; height: 0.7in; border-radius: 0.16in; display: grid; place-items: center;
+    background: rgba(212,166,74,.14); border: 2px solid rgba(212,166,74,.5); color: var(--gold-2); }
+  .icon svg { width: 0.38in; height: 0.38in; }
+  h2 { font-size: 30pt; line-height: 1.15; color: var(--gold-2); }
+  h2 small { display: block; font-family: "Hind Siliguri", sans-serif; font-size: 14pt; font-weight: 400; color: var(--muted); }
+
+  .row { display: flex; align-items: baseline; gap: 0.14in; padding: 0.06in 0.05in; border-bottom: 1px dashed rgba(212,166,74,.18); }
+  .no { flex: 0 0 0.44in; height: 0.44in; align-self: center; border-radius: 50%; display: grid; place-items: center;
+    background: var(--gold); color: #1a1408; font-weight: 800; font-size: 16pt; line-height: 1; }
+  .name { font-size: 19pt; font-weight: 500; }
+  .name em { font-style: normal; color: var(--muted); font-size: 14pt; }
+  .dots { flex: 1; min-width: 0.3in; border-bottom: 3px dotted var(--line); transform: translateY(-0.06in); }
+  .price { font-size: 24pt; font-weight: 800; color: var(--gold-2); white-space: nowrap; }
+
+  .spacer { flex: 1; min-height: 0.3in; }
+  footer { border-top: 3px solid var(--gold); padding-top: 0.3in; text-align: center; }
+  .call { font-family: "Baloo Da 2", sans-serif; font-size: 40pt; font-weight: 800; color: var(--gold-2); line-height: 1.1; }
+  .call svg { width: 0.45in; height: 0.45in; vertical-align: -0.04in; margin-right: 0.08in; color: var(--gold); }
+  .meta { font-size: 16pt; color: var(--text); margin-top: 0.1in; }
+  .meta span { color: var(--gold); }
+  .fine { margin-top: 0.12in; font-size: 12pt; color: var(--muted); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></symbol>
+  <symbol id="i-razor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l7-7"/><path d="M9 9l6 6"/><path d="M14 4l6 6-5 5-6-6z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.3 6 11.3a6 6 0 0 1-12 0c0-5 6-11.3 6-11.3z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+</svg>
+<div class="sheet">
+  <header>
+    <h1>ফেমাস জেন্টস পার্লার</h1>
+    <div class="owner"><span>স্বত্বাধিকারী:</span> মোঃ আদিল খান</div>
+    <div class="contact"><span>মোবাইল:</span> ০১৯১২-৯২৬৫৫৪ &nbsp;·&nbsp; <span>ইমেইল:</span> adilkhan01912@gmail.com</div>
+    <div class="contact"><span>ঠিকানা:</span> বাড়ি ১২, ব্লক সি, রোড ২০, সেকশন ১০, মিরপুর, ঢাকা-১২১৬</div>
+    <div class="tagline">মূল্যতালিকা</div>
+  </header>
+  
+  <section>
+    <div class="sec-head">
+      <div class="icon"><svg><use href="#i-scissors"/></svg></div>
+      <h2>হেয়ার কাটিং<small>ক্লাসিক থেকে ট্রেন্ডি — আপনার পছন্দমতো</small></h2>
+    </div>
+    
+    <div class="row">
+      <span class="no">১</span>
+      <span class="name">হেয়ার কাট (নরমাল) <em>(বড়দের ও বাচ্চাদের)</em></span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২</span>
+      <span class="name">স্টাইলিশ হেয়ার কাট <em>(যেকোনো স্টাইল অনুযায়ী বড়দের ও বাচ্চাদের)</em></span>
+      <span class="dots"></span>
+      <span class="price">৳২৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩</span>
+      <span class="name">ফেড হেয়ার কাট</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪</span>
+      <span class="name">স্কিন ফেড হেয়ার কাট</span>
+      <span class="dots"></span>
+      <span class="price">৳৩০০</span>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="icon"><svg><use href="#i-drop"/></svg></div>
+      <h2>হেয়ার কাট + শ্যাম্পু</h2>
+    </div>
+    
+    <div class="row">
+      <span class="no">৫</span>
+      <span class="name">হেয়ার কাট উইথ শ্যাম্পু (নরমাল)</span>
+      <span class="dots"></span>
+      <span class="price">৳২৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৬</span>
+      <span class="name">স্টাইলিশ হেয়ার কাট উইথ শ্যাম্পু</span>
+      <span class="dots"></span>
+      <span class="price">৳৩০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৭</span>
+      <span class="name">ফেড হেয়ার কাট উইথ শ্যাম্পু</span>
+      <span class="dots"></span>
+      <span class="price">৳২৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৮</span>
+      <span class="name">স্কিন ফেড হেয়ার কাট উইথ শ্যাম্পু</span>
+      <span class="dots"></span>
+      <span class="price">৳৩৫০</span>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="icon"><svg><use href="#i-razor"/></svg></div>
+      <h2>শেভ / দাড়ি কাটিং<small>পরিষ্কার শেভ ও শার্প দাড়ির শেপ</small></h2>
+    </div>
+    
+    <div class="row">
+      <span class="no">৯</span>
+      <span class="name">নরমাল শেভ</span>
+      <span class="dots"></span>
+      <span class="price">৳১৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">১০</span>
+      <span class="name">স্টাইলিশ দাড়ি কাটিং</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">১১</span>
+      <span class="name">নরমাল দাড়ি ট্রিম</span>
+      <span class="dots"></span>
+      <span class="price">৳১৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">১২</span>
+      <span class="name">শুধু জিরো দাড়ি ট্রিম</span>
+      <span class="dots"></span>
+      <span class="price">৳১০০</span>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="icon"><svg><use href="#i-drop"/></svg></div>
+      <h2>হেয়ার / দাড়ি কালার<small>মানসম্মত কালার, দীর্ঘস্থায়ী ফলাফল</small></h2>
+    </div>
+    
+    <div class="row">
+      <span class="no">১৩</span>
+      <span class="name">হেয়ার কাট শ্যাম্পু সহ ন্যাচারাল হাই স্পিড ব্ল্যাক কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳৬০০</span>
+    </div>
+    <div class="row">
+      <span class="no">১৪</span>
+      <span class="name">হেয়ার কাট শ্যাম্পু সহ ন্যাচারাল বিগেন ব্ল্যাক কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳৮০০</span>
+    </div>
+    <div class="row">
+      <span class="no">১৫</span>
+      <span class="name">হেয়ার কাট শ্যাম্পু সহ ন্যাচারাল গার্নিয়ার ডার্ক ব্রাউন কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳৬০০</span>
+    </div>
+    <div class="row">
+      <span class="no">১৬</span>
+      <span class="name">হেয়ার কাট শ্যাম্পু সহ ন্যাচারাল গার্নিয়ার বারগান্ডি কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳৬০০</span>
+    </div>
+    <div class="row">
+      <span class="no">১৭</span>
+      <span class="name">হেয়ার কাট শ্যাম্পু সহ ন্যাচারাল মার্ক স্পিড ব্ল্যাক কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳৬০০</span>
+    </div>
+    <div class="row">
+      <span class="no">১৮</span>
+      <span class="name">দাড়ি ন্যাচারাল হাই স্পিড ব্ল্যাক কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">১৯</span>
+      <span class="name">দাড়ি ন্যাচারাল গার্নিয়ার বারগান্ডি কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২০</span>
+      <span class="name">দাড়ি ন্যাচারাল গার্নিয়ার ডার্ক ব্রাউন কালার</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২১</span>
+      <span class="name">দাড়ি কাট কালার ন্যাচারাল মার্ক স্পিড ব্ল্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="icon"><svg><use href="#i-spark"/></svg></div>
+      <h2>ফ্যাসিয়াল<small>ত্বকের যত্নে রিফ্রেশিং ট্রিটমেন্ট</small></h2>
+    </div>
+    
+    <div class="row">
+      <span class="no">২২</span>
+      <span class="name">নরমাল ক্লিনজার মিল্ক ফেস ওয়াশ</span>
+      <span class="dots"></span>
+      <span class="price">৳১০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২৩</span>
+      <span class="name">নরমাল স্ক্রাব ফ্যাসিয়াল</span>
+      <span class="dots"></span>
+      <span class="price">৳১৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">২৪</span>
+      <span class="name">নরমাল স্ক্রাব ফ্যাসিয়াল উইথ স্টিম</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২৫</span>
+      <span class="name">ঘারে ম্যাঙ্গো ব্লিচ</span>
+      <span class="dots"></span>
+      <span class="price">৳৩০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২৬</span>
+      <span class="name">স্ক্রাব উইথ গোল্ড জেল</span>
+      <span class="dots"></span>
+      <span class="price">৳৩০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২৭</span>
+      <span class="name">হাফ ফেস গোল্ড মাস্ক উইথ স্ক্রাব ফ্যাসিয়াল</span>
+      <span class="dots"></span>
+      <span class="price">৳৪০০</span>
+    </div>
+    <div class="row">
+      <span class="no">২৮</span>
+      <span class="name">হাফ ফেস ব্ল্যাক মাস্ক উইথ স্ক্রাব ফ্যাসিয়াল</span>
+      <span class="dots"></span>
+      <span class="price">৳৪৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">২৯</span>
+      <span class="name">ফ্যাসিয়াল গোল্ড ৩ প্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩০</span>
+      <span class="name">ফ্যাসিয়াল ডায়মন্ড ৩ প্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩১</span>
+      <span class="name">ফ্যাসিয়াল হারবাল ৩ প্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩২</span>
+      <span class="name">ফুল ফেস গোল্ড মাস্ক উইথ স্ক্রাব ফ্যাসিয়াল</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩৩</span>
+      <span class="name">নোজ টেপ উইথ স্ক্রাব গোল্ড জেল প্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩৪</span>
+      <span class="name">ফুল ফেস ব্ল্যাক মাস্ক উইথ স্ক্রাব ফ্যাসিয়াল</span>
+      <span class="dots"></span>
+      <span class="price">৳৫৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩৫</span>
+      <span class="name">ফ্যাসিয়াল গোল্ড ৫ প্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳৭০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩৬</span>
+      <span class="name">ফ্যাসিয়াল ডায়মন্ড ৫ প্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳৭০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩৭</span>
+      <span class="name">ফ্যাসিয়াল হারবাল ৫ প্যাক</span>
+      <span class="dots"></span>
+      <span class="price">৳৭০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৩৮</span>
+      <span class="name">স্পেশাল ফ্যাসিয়াল</span>
+      <span class="dots"></span>
+      <span class="price">৳১০০০</span>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="icon"><svg><use href="#i-leaf"/></svg></div>
+      <h2>হেয়ার ট্রিটমেন্ট<small>স্বাস্থ্যোজ্জ্বল চুলের জন্য বিশেষ যত্ন</small></h2>
+    </div>
+    
+    <div class="row">
+      <span class="no">৩৯</span>
+      <span class="name">হেয়ার রিবন্ডিং হাফ</span>
+      <span class="dots"></span>
+      <span class="price">৳২৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪০</span>
+      <span class="name">হেয়ার রিবন্ডিং ফুল</span>
+      <span class="dots"></span>
+      <span class="price">৳৩৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪১</span>
+      <span class="name">হেয়ার ট্রিটমেন্ট স্পা</span>
+      <span class="dots"></span>
+      <span class="price">৳৮০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪২</span>
+      <span class="name">হট অয়েল ম্যাসাজ</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪৩</span>
+      <span class="name">হট অয়েল ম্যাসাজ উইথ শ্যাম্পু</span>
+      <span class="dots"></span>
+      <span class="price">৳২৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪৪</span>
+      <span class="name">শাইনিং শ্যাম্পু হেয়ার ওয়াশ</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪৫</span>
+      <span class="name">নরমাল মাথা শ্যাম্পু ওয়াশ</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪৬</span>
+      <span class="name">অ্যান্টি ড্যানড্রাফ শ্যাম্পু ওয়াশ</span>
+      <span class="dots"></span>
+      <span class="price">৳১০০</span>
+    </div>
+  </section>
+  <section>
+    <div class="sec-head">
+      <div class="icon"><svg><use href="#i-spark"/></svg></div>
+      <h2>অন্যান্য</h2>
+    </div>
+    
+    <div class="row">
+      <span class="no">৪৭</span>
+      <span class="name">নরমাল মাথা ম্যাসাজ</span>
+      <span class="dots"></span>
+      <span class="price">৳১০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪৮</span>
+      <span class="name">মাথা ও বডি ম্যাসাজ</span>
+      <span class="dots"></span>
+      <span class="price">৳১৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৪৯</span>
+      <span class="name">হোম সার্ভিস প্রতিজন হেয়ার কাট</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫০</span>
+      <span class="name">হোম সার্ভিস প্রতিজন দাড়ি কাট</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫১</span>
+      <span class="name">হোম সার্ভিস প্রতিজন চুল ও দাড়ি কাট</span>
+      <span class="dots"></span>
+      <span class="price">৳৮০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫২</span>
+      <span class="name">হোম সার্ভিস নবজাতক শিশু টাক করা</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫৩</span>
+      <span class="name">হোম সার্ভিস বাচ্চাদের হেয়ার কাট প্রতিজন</span>
+      <span class="dots"></span>
+      <span class="price">৳৫০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫৪</span>
+      <span class="name">ফোম দিয়ে টাক করা</span>
+      <span class="dots"></span>
+      <span class="price">৳২০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫৫</span>
+      <span class="name">জিরো সাইজ ট্রিম করা</span>
+      <span class="dots"></span>
+      <span class="price">৳১৫০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫৬</span>
+      <span class="name">হেয়ার জেল দিয়ে চুল সেট করা</span>
+      <span class="dots"></span>
+      <span class="price">৳১০০</span>
+    </div>
+    <div class="row">
+      <span class="no">৫৭</span>
+      <span class="name">হেয়ার স্প্রে দিয়ে চুল সেট করা</span>
+      <span class="dots"></span>
+      <span class="price">৳১০০</span>
+    </div>
+  </section>
+  <div class="spacer"></div>
+  <footer>
+    <div class="meta"><span>খোলার সময়:</span> সকাল ১১টা – রাত ১১টা</div>
+    <div class="fine">সকল মূল্য টাকায় (৳)</div>
+  </footer>
+</div>
+<script>
+  // After fonts load, make the PDF page exactly as tall as the content (never under 48in).
+  document.fonts.ready.then(() => {
+    const inches = Math.ceil(document.querySelector(".sheet").getBoundingClientRect().height / 96 * 10) / 10;
+    const h = Math.max(48, inches);
+    document.getElementById("page").textContent = "@page { size: 10in " + h + "in; margin: 0; }";
+    document.title = "H=" + h;
+  });
+</script>
+</body>
+</html>
